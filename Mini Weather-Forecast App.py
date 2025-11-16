@@ -1,7 +1,7 @@
 import requests
 from datetime import datetime
 
-API_KEY = "938b767964f4202fc155ff286bc62b2f"
+API_KEY = "API"
 
 try:
     print("\n********Weather App*********\n")

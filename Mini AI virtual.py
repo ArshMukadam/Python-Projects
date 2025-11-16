@@ -1,6 +1,6 @@
 from groq import Groq
 
-client = Groq(api_key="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")   
+client = Groq(api_key="API")   
 
 messages = []
 

@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "0bff24a527004d78994406b21ba4f1d5"
+API_KEY = "API"
 BASE_URL = "https://newsapi.org/v2/top-headlines"
 
 topics = {
