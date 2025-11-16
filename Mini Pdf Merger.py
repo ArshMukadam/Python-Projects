@@ -1,0 +1,11 @@
+import os
+files=os.listdir("C:/Programming/Python/Projects")
+print(files)
+
+from pypdf import PdfWriter
+merger = PdfWriter()
+for pdf in ["file1.pdf", "file2.pdf", "file3.pdf"]:
+    merger.append(pdf)
+
+merger.write("merged-pdf.pdf")
+merger.close()
